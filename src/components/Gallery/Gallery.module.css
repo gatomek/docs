@@ -1,0 +1,16 @@
+.viewer {
+    width: 800px;
+    height: 500px;
+    border: solid 1px gray;
+}
+
+.img {
+    padding: 0;
+    max-width: 800px;
+}
+
+.thumbnail {
+    width: 150px;
+    padding-right: 5px;
+    padding-top: 5px;
+}

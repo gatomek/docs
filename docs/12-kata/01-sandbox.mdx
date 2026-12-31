@@ -1,0 +1,64 @@
+---
+sidebar_position: 1
+sidebar_label: Sandbox
+---
+
+# Sandbox
+
+## Docs
+
+- https://docusaurus.io/docs/markdown-features
+
+
+## Tabs
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+<Tabs>
+    <TabItem value="apple" label="Apple" default>
+        This is an apple 🍎
+    </TabItem>
+    <TabItem value="orange" label="Orange">
+        This is an orange 🍊
+    </TabItem>
+    <TabItem value="banana" label="Banana">
+        This is a banana 🍌
+    </TabItem>
+</Tabs>
+
+## Code block
+
+```sh showLineNumbers title="Instalacja narzędzia eslint (sh) with line selection" {1}
+npm install --save-dev eslint @eslint/js typescript typescript-eslint
+```
+
+```bash showLineNumbers title="Instalacja narzędzia eslint (bash)"
+npm install --save-dev eslint @eslint/js typescript typescript-eslint
+```
+
+## Html pre tag
+
+<pre>
+    <b>Input: </b>1 2 3 4 {'\n'}
+    <b>Output: </b>"366300745"{'\n'}
+</pre>
+
+
+## Admonitions
+
+:::tip[DID YOU KNOW...]
+
+Some **content** with _Markdown_ `syntax`. Check [this `api`](#diagrams).
+
+:::
+
+## Diagrams
+
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
