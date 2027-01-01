@@ -1,0 +1,25 @@
+---
+sidebar_position: 2
+sidebar_label: Technical Backlog
+---
+
+# Technical Backlog
+Technical backlog
+
+## List
+- icao processing always with capital letters
+- treating icao as 24-bit number (not string) in database processing
+- geo locations processing as integers, not decimal (multiplication by 1M)
+- usage of [heyapi](https://heyapi.dev/) to generate api types for backend communication (2 endpoints)
+- usage of [redis db](https://redis.io/) and logs for current view processing (collector)
+- usage of spring cloud config application to dynamic control of system params (sampling frequency)
+- usage of audience parameter in kc jwt access token for flight-radar client
+- setting up frontend on castle server
+- running from one dns address to minimize the OPTIONS requests overhead
+- add auth for analyzer
+- unifing the approach to calculating server time stats in collector and in analyzer
+- running up apps despite that the rabbitmq is not available
+- [clock] add ansible on tower catapult
+
+## Questions
+- can i replace keycloak js library with any other openid-connect library?
