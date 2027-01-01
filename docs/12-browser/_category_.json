@@ -1,8 +1,8 @@
 {
-  "label": "Kata",
+  "label": "Browser",
   "position": 12,
   "link": {
     "type": "generated-index",
-    "description": "Kata"
+    "description": "Browser"
   }
 }
